@@ -1,0 +1,194 @@
+* { box-sizing: border-box; }
+
+:root {
+  --campus-green: #78bf3c;
+  --deep-blue: #073d59;
+  --ink: #203047;
+  --muted: #9299a1;
+  --page: #f3f4f6;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--page);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.browser-bar {
+  height: 48px;
+  padding: 0 22px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: #24262b;
+  color: #f4f4f5;
+  font-size: 13px;
+}
+.browser-dot { width: 7px; height: 7px; border-radius: 50%; background: #777b82; }
+.address {
+  margin: 0 auto;
+  min-width: 230px;
+  max-width: 440px;
+  padding: 7px 18px;
+  border-radius: 18px;
+  text-align: center;
+  background: #393c44;
+  color: #e6e6e8;
+}
+.browser-menu { font-size: 23px; }
+
+.topbar {
+  height: 118px;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 14px 28px;
+  background: var(--campus-green);
+  color: white;
+}
+.brand { display: flex; align-items: center; height: 54px; color: white; }
+.brand-script { font-family: Georgia, serif; font-style: italic; font-size: 30px; }
+.brand-star { font-size: 34px; margin: 0 5px; transform: rotate(-12deg); }
+.brand-campus {
+  padding: 3px 0 5px;
+  border-top: 1px solid rgba(255,255,255,.9);
+  border-bottom: 1px solid rgba(255,255,255,.9);
+  letter-spacing: 5px;
+  font-size: 17px;
+}
+.header-actions { margin-left: auto; }
+.icon-button {
+  width: 38px; height: 38px; border: 2px solid white; border-radius: 50%;
+  color: white; background: transparent; font-size: 19px; cursor: default;
+}
+.hamburger {
+  position: absolute; left: 28px; bottom: 12px;
+  display: grid; gap: 5px; padding: 0; border: 0; background: none;
+}
+.hamburger span { display: block; width: 30px; height: 5px; border-radius: 4px; background: white; }
+
+.page { width: min(1180px, calc(100% - 64px)); margin: 34px auto 110px; }
+.grades, .schedule {
+  overflow: hidden;
+  border-radius: 13px;
+  background: white;
+  box-shadow: 0 7px 22px rgba(28, 43, 58, .08);
+}
+.grades { margin-bottom: 38px; }
+.section-title {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  padding: 0 32px;
+  background: var(--deep-blue);
+  color: white;
+}
+.section-title h1, .section-title h2 {
+  margin: 0;
+  font-size: clamp(22px, 3vw, 34px);
+  font-weight: 600;
+}
+.grades-title { gap: 28px; }
+.back-arrow { font-size: 48px; line-height: 1; font-weight: 300; }
+.grade-content {
+  min-height: 176px;
+  padding: 24px 28px 25px;
+  text-align: center;
+}
+.grade-score { display: flex; justify-content: center; align-items: center; gap: 15px; }
+.grade-score strong { font-size: 42px; font-weight: 400; }
+.edit-icon { font-size: 39px; color: #24566a; transform: rotate(-12deg); }
+.grade-content p { margin: 4px 0 8px; font-size: 20px; }
+.grade-content time { color: var(--muted); font-size: 17px; }
+
+.datebar {
+  height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  background: #eceef1;
+  border: 1px solid #d8dce1;
+}
+.datebar h3 { margin: 0; font-size: 32px; font-weight: 600; }
+.date-arrow { color: #286079; font-size: 42px; line-height: 1; }
+.calendar { display: grid; grid-template-columns: 80px 1fr; gap: 14px; padding: 24px 28px 18px; }
+.week {
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  border-right: 2px solid #d9dfe4; padding: 0 12px 0 0;
+  font-size: 27px;
+}
+.week strong { font-weight: 400; }
+.events { display: grid; gap: 12px; }
+.event {
+  border-radius: 18px;
+  color: white;
+  padding: 20px 25px;
+  font-size: 19px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.event p { margin: 0; }
+.event p + p { margin-top: 2px; }
+.event .course-code { margin-top: 23px; }
+.exam { background: #ff4d50; }
+.english { background: #59c900; }
+
+.profile-menu {
+  position: absolute;
+  z-index: 2;
+  top: 138px;
+  right: max(28px, calc((100% - 1180px) / 2));
+  width: 270px;
+  padding: 18px 22px;
+  background: #fff;
+  border-radius: 13px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.18);
+  font-size: 21px;
+}
+.profile-name { padding-bottom: 15px; border-bottom: 1px solid #e4e6e9; font-size: 23px; font-weight: 700; }
+.menu-item { display: flex; align-items: center; gap: 14px; padding-top: 17px; }
+.menu-icon { font-size: 17px; font-weight: bold; border: 2px solid #26374b; border-radius: 3px; padding: 1px 3px; }
+.logout-icon { font-size: 27px; font-weight: bold; }
+
+.mobile-nav { display: none; }
+
+@media (max-width: 650px) {
+  .browser-bar { height: 54px; padding: 0 12px; }
+  .address { min-width: 0; width: 68%; font-size: 12px; }
+  .topbar { height: 116px; padding: 13px 18px; }
+  .brand-script { font-size: 26px; }
+  .brand-campus { font-size: 14px; letter-spacing: 4px; }
+  .hamburger { left: 19px; }
+  .page { width: calc(100% - 28px); margin: 26px auto 115px; }
+  .grades { margin-bottom: 20px; }
+  .section-title { min-height: 65px; padding: 0 18px; }
+  .grades-title { gap: 15px; }
+  .section-title h1, .section-title h2 { font-size: 23px; }
+  .back-arrow { font-size: 38px; }
+  .grade-content { min-height: 150px; padding: 20px 12px; }
+  .grade-score strong { font-size: 34px; }
+  .grade-content p { font-size: 15px; }
+  .grade-content time { font-size: 14px; }
+  .datebar { height: 66px; padding: 0 17px; }
+  .datebar h3 { font-size: 23px; }
+  .calendar { grid-template-columns: 50px 1fr; gap: 8px; padding: 16px 10px 12px; }
+  .week { font-size: 20px; }
+  .event { padding: 14px 13px; border-radius: 14px; font-size: 14px; line-height: 1.42; }
+  .event .course-code { margin-top: 17px; }
+  .profile-menu { top: 128px; right: 12px; width: 220px; padding: 14px 16px; font-size: 17px; }
+  .profile-name { font-size: 19px; }
+  .menu-item { padding-top: 13px; }
+  .mobile-nav {
+    position: fixed; bottom: 0; left: 0; right: 0; height: 72px;
+    display: flex; align-items: center; justify-content: space-around;
+    background: #25272c; color: white; font-size: 30px;
+    border-top: 1px solid #555;
+  }
+  .mobile-nav .muted { color: #777d84; }
+  .mobile-nav .ask { border: 1px solid #777d84; border-radius: 28px; padding: 9px 15px; font-size: 15px; }
+  .mobile-nav .tabs { border: 2px solid white; border-radius: 7px; padding: 0 5px; font-size: 17px; }
+}
