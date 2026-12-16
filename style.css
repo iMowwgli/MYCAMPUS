@@ -268,20 +268,19 @@ body{overflow-x:hidden}
 .menu-item{
   display:flex;
   align-items:center;
-  gap:6px;
+  gap:7px;
   padding:7px 5px 3px;
   white-space:nowrap;
 }
 
-.language-symbol{
-  font-size:10px;
-  font-weight:700;
+.menu-icon{
+  display:block;
+  flex:0 0 auto;
+  height:13px;
 }
 
-.logout-symbol{
-  font-size:15px;
-  font-weight:700;
-}
+.lang-icon{width:26px}
+.out-icon{width:26px;height:14px}
 
 @media(max-width:390px){
   .page{width:91%}
