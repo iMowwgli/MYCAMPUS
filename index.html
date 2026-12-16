@@ -1,38 +1,93 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>MyCampus</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
 <header class="topbar">
   <img class="brand-image" src="mycampus-logo.jpg" alt="My Campus">
-  <button class="icon-button" id="profileButton" aria-label="Profil" aria-expanded="false"><img src="profile-icon.jpg" alt=""></button>
-  <button class="hamburger" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+
+  <button class="profile-button" id="profileButton" aria-label="Profil" aria-expanded="false">
+    <img src="profile-icon.jpg" alt="">
+  </button>
+
+  <button class="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
 </header>
+
 <main class="page">
   <section class="grades">
-    <div class="section-title grades-title"><span class="back-arrow">‹</span><h1>Mes dernières notes</h1></div>
+    <div class="section-title grades-title">
+      <span class="back-arrow">‹</span>
+      <h1>Mes dernières notes</h1>
+    </div>
+
     <div class="grade-content">
-      <div class="grade-score"><img class="note-icon" src="note-icon.jpg" alt=""><strong>16</strong></div>
-      <p>Parasitologie Partie 2 : Les ectoparasites</p><time datetime="2026-12-14">14/12/2026</time>
+      <div class="grade-score">
+        <img class="note-icon" src="note-icon.jpg" alt="">
+        <strong>16</strong>
+      </div>
+      <p>Parasitologie Partie 2 : Les ectoparasites</p>
+      <time datetime="2026-12-14">14/12/2026</time>
     </div>
   </section>
+
   <section class="schedule">
-    <div class="section-title"><h2>Emploi du temps</h2></div>
-    <div class="datebar"><span class="date-arrow">‹</span><h3>16 Décembre</h3><span class="date-arrow">›</span></div>
-    <div class="calendar"><aside class="week"><span>W</span><strong>51</strong></aside><div class="events">
-      <article class="event exam"><p>11:40-12:40 / EXAMEN_ECRIT / MSA_A2_012 / MSA_ME3_041_INFO1 / MSA_ME3_042_INFO2 / MSA_ME3_047_INFO3 / MSA_ME3_060_INFO4</p><p>Immunologie Générale /</p><p class="course-code">2627_MSA_VETO_2A_S03</p></article>
-      <article class="event english"><p>14:55-16:25 / TD / MSA_ME2_041_TD01</p><p>Anglais /</p><p>Céleste HYDE</p><p>2627_MSA_VETO_2A_S03_S1</p></article>
-    </div></div>
+    <div class="section-title schedule-title">
+      <h2>Emploi du temps</h2>
+    </div>
+
+    <div class="datebar">
+      <span class="date-arrow">‹</span>
+      <h3>16 Décembre</h3>
+      <span class="date-arrow">›</span>
+    </div>
+
+    <div class="calendar">
+      <aside class="week">
+        <span>W</span>
+        <strong>51</strong>
+      </aside>
+
+      <div class="events">
+        <article class="event exam">
+          <p>11:40-12:40 / EXAMEN_ECRIT / MSA_A2_012 / MSA_ME3_041_INFO1 / MSA_ME3_042_INFO2 / MSA_ME3_047_INFO3 / MSA_ME3_060_INFO4</p>
+          <p>Immunologie Générale /</p>
+          <p class="course-code">2627_MSA_VETO_2A_S03</p>
+        </article>
+
+        <article class="event english">
+          <p>14:55-16:25 / TD / MSA_ME2_041_TD01</p>
+          <p>Anglais /</p>
+          <p>Céleste HYDE</p>
+          <p>2627_MSA_VETO_2A_S03_S1</p>
+        </article>
+      </div>
+    </div>
   </section>
 </main>
-<aside class="profile-menu" id="profileMenu" hidden><div class="profile-name">Ryan<br>ROBERT</div><div class="menu-item"><span>A文</span> Langue</div><div class="menu-item"><span>↪</span> Déconnexion</div></aside>
+
+<aside class="profile-menu" id="profileMenu" hidden>
+  <div class="profile-name">Ryan<br>ROBERT</div>
+  <div class="menu-item"><span class="language-symbol">A文</span><span>Langue</span></div>
+  <div class="menu-item"><span class="logout-symbol">↪</span><span>Déconnexion</span></div>
+</aside>
+
 <script>
-const b=document.getElementById('profileButton'),m=document.getElementById('profileMenu');
-b.addEventListener('click',()=>{const o=!m.hidden;m.hidden=o;b.setAttribute('aria-expanded',String(!o));});
+  const profileButton = document.getElementById("profileButton");
+  const profileMenu = document.getElementById("profileMenu");
+
+  profileButton.addEventListener("click", () => {
+    const isOpen = !profileMenu.hidden;
+    profileMenu.hidden = isOpen;
+    profileButton.setAttribute("aria-expanded", String(!isOpen));
+  });
 </script>
+
 </body>
 </html>
