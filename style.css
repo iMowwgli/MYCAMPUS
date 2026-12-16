@@ -5,11 +5,11 @@
   --notes-blue:#064b6c;
   --schedule-blue:#376875;
   --page:#f4f4f4;
-  --date:#e7e7e7;
+  --date:#e6e6e6;
   --exam:#ff5256;
-  --course:#5bd000;
+  --course:#5fd100;
   --text:#424242;
-  --muted:#c0c3c6;
+  --muted:#c2c4c6;
 }
 
 html,body{
@@ -26,7 +26,7 @@ body{overflow-x:hidden}
 /* HEADER */
 .topbar{
   position:relative;
-  height:92px;
+  height:76px;
   background:var(--green);
 }
 
@@ -34,37 +34,29 @@ body{overflow-x:hidden}
   position:absolute;
   top:10px;
   left:14px;
-  width:112px;
-  height:34px;
-  background-image:url("mycampus-logo.jpg");
-  background-repeat:no-repeat;
-  background-size:contain;
-  background-position:center;
-  filter:contrast(1.05) saturate(1.04);
+  width:90px;
+  height:26px;
+  background:url("mycampus-logo.jpg") center/contain no-repeat;
+  filter:contrast(1.05) saturate(1.03);
 }
 
 .profile-button{
   position:absolute;
   top:42px;
-  right:12px;
-  width:30px;
-  height:30px;
+  right:13px;
+  width:21px;
+  height:21px;
   padding:0;
   border:0;
   border-radius:50%;
-  background-color:transparent;
-  background-image:url("profile-icon.jpg");
-  background-repeat:no-repeat;
-  background-size:contain;
-  background-position:center;
-  overflow:hidden;
+  background:transparent url("profile-icon.jpg") center/contain no-repeat;
   cursor:pointer;
 }
 
 .hamburger{
   position:absolute;
   left:16px;
-  bottom:11px;
+  bottom:10px;
   display:grid;
   gap:3px;
   padding:0;
@@ -73,8 +65,8 @@ body{overflow-x:hidden}
 }
 
 .hamburger span{
-  width:27px;
-  height:4px;
+  width:21px;
+  height:3px;
   background:#fff;
   border-radius:1px;
 }
@@ -83,7 +75,7 @@ body{overflow-x:hidden}
 .page{
   width:91%;
   max-width:430px;
-  margin:34px auto 30px;
+  margin:18px auto 28px;
 }
 
 .grades,.schedule{
@@ -92,7 +84,7 @@ body{overflow-x:hidden}
   border-radius:0;
 }
 
-.grades{margin-bottom:18px}
+.grades{margin-bottom:17px}
 
 /* TITRES */
 .section-title{
@@ -104,13 +96,13 @@ body{overflow-x:hidden}
 .grades-title{
   position:relative;
   justify-content:center;
-  height:43px;
+  height:39px;
   background:var(--notes-blue);
 }
 
 .grades-title h1{
   margin:0;
-  font-size:17px;
+  font-size:14px;
   font-weight:400;
   line-height:1;
   white-space:nowrap;
@@ -118,44 +110,41 @@ body{overflow-x:hidden}
 
 .back-arrow{
   position:absolute;
-  left:14px;
+  left:12px;
   top:50%;
   transform:translateY(-53%);
   color:#9fb6bf;
-  font-size:31px;
+  font-size:26px;
   font-weight:300;
   line-height:1;
 }
 
 /* NOTES */
 .grade-content{
-  height:93px;
-  padding-top:18px;
+  height:82px;
+  padding-top:16px;
   text-align:center;
 }
 
 .grade-score{
-  height:32px;
+  height:24px;
   display:flex;
   align-items:center;
   justify-content:center;
-  gap:6px;
+  gap:4px;
 }
 
 .note-icon{
   display:inline-block;
-  width:32px;
-  height:32px;
-  flex:0 0 32px;
-  background-image:url("note-icon.jpg");
-  background-repeat:no-repeat;
-  background-size:contain;
-  background-position:center;
-  filter:contrast(1.06) saturate(.9);
+  width:22px;
+  height:22px;
+  flex:0 0 22px;
+  background:url("note-icon.jpg") center/contain no-repeat;
+  filter:contrast(1.08) saturate(.9);
 }
 
 .grade-score strong{
-  font-size:24px;
+  font-size:19px;
   line-height:1;
   font-weight:400;
   color:#222;
@@ -163,7 +152,7 @@ body{overflow-x:hidden}
 
 .grade-content p{
   margin:2px 0 0;
-  font-size:11px;
+  font-size:9.5px;
   line-height:1.15;
   white-space:nowrap;
 }
@@ -171,26 +160,26 @@ body{overflow-x:hidden}
 .grade-content time{
   display:block;
   margin-top:1px;
-  font-size:10px;
+  font-size:8.5px;
   color:var(--muted);
 }
 
 /* SCHEDULE */
 .schedule-title{
-  height:53px;
-  padding:0 13px;
+  height:48px;
+  padding:0 12px;
   background:var(--schedule-blue);
 }
 
 .schedule-title h2{
   margin:0;
-  font-size:23px;
+  font-size:18px;
   font-weight:400;
   line-height:1;
 }
 
 .datebar{
-  height:52px;
+  height:47px;
   display:flex;
   align-items:center;
   justify-content:space-between;
@@ -201,32 +190,32 @@ body{overflow-x:hidden}
 
 .datebar h3{
   margin:0;
-  font-size:22px;
+  font-size:18px;
   line-height:1;
   font-weight:600;
 }
 
 .date-arrow{
   color:#9eafb7;
-  font-size:31px;
+  font-size:27px;
   font-weight:600;
   line-height:1;
 }
 
 .calendar{
   display:grid;
-  grid-template-columns:55px 1fr;
-  padding:12px 15px 0 11px;
+  grid-template-columns:47px 1fr;
+  padding:10px 12px 0 10px;
 }
 
 .week{
   display:flex;
   flex-direction:column;
   align-items:center;
-  gap:7px;
-  padding-right:8px;
-  border-right:2px solid #d8d8d8;
-  font-size:18px;
+  gap:6px;
+  padding-right:7px;
+  border-right:1px solid #d8d8d8;
+  font-size:15px;
   line-height:1;
 }
 
@@ -234,44 +223,44 @@ body{overflow-x:hidden}
 
 .events{
   display:grid;
-  gap:3px;
-  padding-left:4px;
+  gap:2px;
+  padding-left:3px;
 }
 
 .event{
   color:#fff;
-  padding:13px 15px;
-  border-radius:16px;
-  font-size:13px;
-  line-height:1.27;
+  padding:11px 12px;
+  border-radius:10px;
+  font-size:10.5px;
+  line-height:1.24;
   overflow-wrap:anywhere;
 }
 
 .event p{margin:0}
-.event .course-code{margin-top:19px}
+.event .course-code{margin-top:15px}
 .exam{background:var(--exam)}
 .english{background:var(--course)}
 
-/* PROFILE MENU */
+/* MENU PROFIL */
 .profile-menu{
   position:absolute;
   z-index:20;
-  top:105px;
-  right:1px;
-  width:190px;
-  padding:6px;
+  top:86px;
+  right:0;
+  width:145px;
+  padding:4px;
   background:#fff;
   border:1px solid #aaa;
   border-radius:2px;
-  box-shadow:0 2px 7px rgba(0,0,0,.3);
+  box-shadow:0 2px 6px rgba(0,0,0,.28);
   color:#555;
-  font-size:16px;
+  font-size:13px;
 }
 
 .profile-name{
-  padding:7px;
+  padding:5px 6px;
   background:#eee;
-  font-size:19px;
+  font-size:15px;
   line-height:1.05;
   font-weight:400;
 }
@@ -279,27 +268,23 @@ body{overflow-x:hidden}
 .menu-item{
   display:flex;
   align-items:center;
-  gap:7px;
-  padding:10px 7px 5px;
+  gap:6px;
+  padding:7px 5px 3px;
   white-space:nowrap;
 }
 
 .language-symbol{
-  font-size:12px;
+  font-size:10px;
   font-weight:700;
 }
 
 .logout-symbol{
-  font-size:18px;
+  font-size:15px;
   font-weight:700;
 }
 
 @media(max-width:390px){
   .page{width:91%}
-  .grades-title h1{font-size:16px}
-  .schedule-title h2{font-size:22px}
-  .datebar h3{font-size:21px}
-  .event{font-size:12px}
 }
 
 @media(min-width:651px){
