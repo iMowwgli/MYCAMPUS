@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MyCampus</title>
-  <link rel="stylesheet" href="style_capture.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="topbar">
@@ -30,5 +30,9 @@
   </section>
 </main>
 <aside class="profile-menu" id="profileMenu" hidden><div class="profile-name">Ryan<br>ROBERT</div><div class="menu-item"><span>A文</span> Langue</div><div class="menu-item"><span>↪</span> Déconnexion</div></aside>
-<script>const b=document.getElementById('profileButton'),m=document.getElementById('profileMenu');b.addEventListener('click',()=>{const o=!m.hidden;m.hidden=o;b.setAttribute('aria-expanded',String(!o));});</script>
-</body></html>
+<script>
+const b=document.getElementById('profileButton'),m=document.getElementById('profileMenu');
+b.addEventListener('click',()=>{const o=!m.hidden;m.hidden=o;b.setAttribute('aria-expanded',String(!o));});
+</script>
+</body>
+</html>
