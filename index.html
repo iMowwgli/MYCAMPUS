@@ -20,7 +20,7 @@
       <span class="brand-campus">CAMPUS</span>
     </div>
     <div class="header-actions">
-      <button class="icon-button" aria-label="Profil">●</button>
+      <button class="icon-button" id="profileButton" aria-label="Profil" aria-expanded="false">●</button>
     </div>
     <button class="hamburger" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
   </header>
@@ -70,8 +70,8 @@
     </section>
   </main>
 
-  <aside class="profile-menu">
-    <div class="profile-name">Victoire<br>BELLENGER</div>
+  <aside class="profile-menu" id="profileMenu" hidden>
+    <div class="profile-name">Ryan<br>ROBERT</div>
     <div class="menu-item"><span class="menu-icon">A文</span> Langue</div>
     <div class="menu-item"><span class="logout-icon">➜</span> Déconnexion</div>
   </aside>
@@ -79,5 +79,16 @@
   <footer class="mobile-nav">
     <span>‹</span><span class="muted">›</span><span class="ask">⌕ &nbsp; Demander</span><span>⌂</span><span class="tabs">42</span>
   </footer>
+
+  <script>
+    const profileButton = document.getElementById("profileButton");
+    const profileMenu = document.getElementById("profileMenu");
+
+    profileButton.addEventListener("click", () => {
+      const isOpen = !profileMenu.hidden;
+      profileMenu.hidden = isOpen;
+      profileButton.setAttribute("aria-expanded", String(!isOpen));
+    });
+  </script>
 </body>
 </html>
