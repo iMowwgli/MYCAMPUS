@@ -55,8 +55,8 @@ body{overflow-x:hidden}
   background-color:transparent;
   background-image:url("profile-icon.jpg");
   background-repeat:no-repeat;
-  background-size:36px 43px;
-  background-position:center -6px;
+  background-size:31px 37px;
+  background-position:50% 50%;
   overflow:hidden;
   cursor:pointer;
 }
@@ -149,8 +149,8 @@ body{overflow-x:hidden}
   flex:0 0 29px;
   background-image:url("note-icon.jpg");
   background-repeat:no-repeat;
-  background-size:contain;
-  background-position:center;
+  background-size:27px 27px;
+  background-position:50% 50%;
   filter:contrast(1.06) saturate(.9);
 }
 
